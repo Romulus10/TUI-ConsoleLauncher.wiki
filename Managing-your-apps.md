@@ -10,7 +10,7 @@ Launching: com.android.vending.AssetBrowserActivity
 
 # The best friend of those who forget: "apps" #
 
-The main feature of **apps** is showing you a list of every launchable app (= an app that contains at least one activity whose Intent Filter contains the category "android.intent.category.LAUNCHER").
+The main feature of **apps** is showing you a list of all launchable apps (= an app that contains at least one activity whose Intent Filter contains the category "android.intent.category.LAUNCHER").
 ```
 >>apps
 A
