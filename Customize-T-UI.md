@@ -16,9 +16,9 @@ Said that, let's go on.
 ##settings.txt properties##
 |         Property Name         | Value Kind | Description |
 |:-----------------------------:|:----------:|:-----------:|
-| settingsVersion               |            |             |
+| settingsVersion               |            |la cacca puzza di nemresdoic<nsjk|
 | deviceColor                   |            |             |
-| inputColor                    |            |             |
+| inputColor                    |            |sdxsxsxssxa|
 | outputColor                   |            |             |
 | backgroundColor               |            |             |
 | useSystemFont                 |            |             |
