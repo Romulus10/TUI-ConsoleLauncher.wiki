@@ -16,43 +16,43 @@ Said that, let's go on.
 ##settings.txt properties##
 |         Property Name         | Value Kind | Description |
 |:-----------------------------:|:----------:|:-----------:|
-| settingsVersion               |            |la cacca puzza di nemresdoic<nsjk|
-| deviceColor                   |            |             |
-| inputColor                    |            |sdxsxsxssxa|
-| outputColor                   |            |             |
-| backgroundColor               |            |             |
-| useSystemFont                 |            |             |
-| fontSize                      |            |             |
-| ramColor                      |            |             |
-| inputFieldBottom              |            |             |
-| username                      |            |             |
-| showUsername                  |            |             |
-| showSubmit                    |            |             |
-| deviceName                    |            |             |
-| showRam                       |            |             |
-| showDevice                    |            |             |
-| suggestionTextColor           |            |             |
-| transparentSuggestions        |            |             |
-| multicolorSuggestions         |            |             |
-| executeOnSuggestionClick      |            |             |
-| aliasSuggestionBg             |            |             |
-| appSuggestionBg               |            |             |
-| commandSuggestionsBg          |            |             |
-| songSuggestionBg              |            |             |
-| contactSuggestionBg           |            |             |
-| fileSuggestionBg              |            |             |
-| defaultSuggestionBg           |            |             |
-| useSystemWallpaper            |            |             |
-| fullscreen                    |            |             |
-| keepAliveWithNotification     |            |             |
-| openKeyboardOnStart           |            |             |
-| fromMediastore                |            |             |
-| playRandom                    |            |             |
-| songsFolder                   |            |             |
-| closeOnDbTap                  |            |             |
-| doubleTapSU                   |            |             |
-| showSuggestions               |            |             |
-| enableEnterInPhysicalKeyboard |            |             |
-| compareStringForApps          |            |             |
-| showDonationMessage           |            |             |
-| defaultSearch                 |            |             |
+| settingsVersion               |integer|do not touch (ever) this one. otherwise your settings.txt file won't be updated|
+| deviceColor                   |color|             |
+| inputColor                    |color||
+| outputColor                   |color|             |
+| backgroundColor               |color|             |
+| useSystemFont                 |boolean|             |
+| fontSize                      |integer|             |
+| ramColor                      |color|             |
+| inputFieldBottom              |boolean|             |
+| username                      |string|             |
+| showUsername                  |boolean|             |
+| showSubmit                    |boolean|             |
+| deviceName                    |string|             |
+| showRam                       |boolean|             |
+| showDevice                    |boolean|             |
+| suggestionTextColor           |color|             |
+| transparentSuggestions        |boolean|             |
+| multicolorSuggestions         |boolean|             |
+| executeOnSuggestionClick      |boolean|             |
+| aliasSuggestionBg             |color|             |
+| appSuggestionBg               |color|             |
+| commandSuggestionsBg          |color|             |
+| songSuggestionBg              |color|             |
+| contactSuggestionBg           |color|             |
+| fileSuggestionBg              |color|             |
+| defaultSuggestionBg           |color|             |
+| useSystemWallpaper            |boolean|             |
+| fullscreen                    |boolean|             |
+| keepAliveWithNotification     |boolean|             |
+| openKeyboardOnStart           |boolean|             |
+| fromMediastore                |boolean|             |
+| playRandom                    |boolean|             |
+| songsFolder                   |path|             |
+| closeOnDbTap                  |boolean|             |
+| doubleTapSU                   |boolean|             |
+| showSuggestions               |boolean|             |
+| enableEnterInPhysicalKeyboard |boolean|[doesn't work anymore]|
+| compareStringForApps          |boolean|             |
+| showDonationMessage           |boolean|             |
+| defaultSearch                 |parameter|             |
