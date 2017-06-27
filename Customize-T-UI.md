@@ -13,6 +13,7 @@ In order to make a change, you will need to change the *propertyValue* only. NEV
 
 Said that, let's go on.
 
+```
 ##settings.txt properties##
 |         Property Name         | Value Kind | Description |
 |:-----------------------------:|:----------:|:-----------:|
@@ -56,3 +57,4 @@ Said that, let's go on.
 | compareStringForApps          |boolean|set if you want to use CompareString for apps. false by default, it's recommended to use suggestions instead|
 | showDonationMessage           |boolean|set if you want to see a tiny message from the developer sometimes|
 | defaultSearch                 |parameter|set the default behavior of the command "search". can be: -p (Play Store), -f (Files), -g (Google), -y (YouTube), -u (URL)|
+```
